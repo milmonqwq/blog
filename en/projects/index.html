@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="font" href="/_astro/newsreader-latin-wght-normal.CCVVNp6i.woff2" type="font/woff2" crossorigin="anonymous"><link rel="preload" as="font" href="/_astro/noto-serif-sc-118-wght-normal.DxZkDLxk.woff2" type="font/woff2" crossorigin="anonymous"><link rel="preload" as="font" href="/_astro/noto-serif-sc-119-wght-normal.ihm0qo8T.woff2" type="font/woff2" crossorigin="anonymous"><script>
+      (() => {
+        const fonts = document.fonts;
+        if (!fonts) return;
+
+        // Switch the whole family, not individual Chinese glyph ranges.
+        function fallback(face) {
+          const classes = document.documentElement.classList;
+          if (face.family.includes('Newsreader')) classes.add('system-latin');
+          if (face.family.includes('Noto Serif SC')) classes.add('system-cjk');
+          if (face.family.includes('Fira Code')) classes.add('system-code');
+          if (face.family.includes('KaTeX_')) classes.add('system-math');
+        }
+
+        let timeout;
+        fonts.addEventListener('loading', () => {
+          timeout = setTimeout(() => {
+            for (const face of fonts) {
+              if (face.status === 'loading') fallback(face);
+            }
+          }, 5000);
+        });
+        fonts.addEventListener('loadingdone', () => clearTimeout(timeout));
+        fonts.addEventListener('loadingerror', event => event.fontfaces.forEach(fallback));
+      })();
+    </script><script>
+        if ('serviceWorker' in navigator) {
+          navigator.serviceWorker.register('/font-cache.js').catch(error => {
+            console.warn('Using the browser font cache only:', error);
+          });
+        }
+      </script><title>Projects · Milmon&#39;s Blog</title><meta name="description" content="Milmon’s notes on math, programming, and everyday life."><link rel="canonical" href="https://blog.milmon.top/en/projects/"><link rel="alternate" hreflang="zh-CN" href="https://blog.milmon.top/projects/"><link rel="alternate" hreflang="en" href="https://blog.milmon.top/en/projects/"><link rel="alternate" type="application/rss+xml" title="Milmon's Blog" href="/en/rss.xml"><link rel="stylesheet" href="/_astro/Site.BsVuVyCV.css"><style>.cover[data-astro-cid-d7ujiis4]{flex:none;width:24%}.arrow[data-astro-cid-d7ujiis4]{font-size:28px}@media (width<=750px){.cover[data-astro-cid-d7ujiis4]{width:100%;max-width:360px}}
+</style></head><body><header class="masthead"><a class="brand" href="/en/"><img src="/avatar.png" alt="" width="40" height="40">Milmon's Blog</a><nav aria-label="Main navigation"><a href="/en/">Home</a><a href="/en/archive/">Archive</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/about/">About</a><div class="language"><a href="/projects/" hreflang="zh-CN" aria-label="Switch to Chinese" title="Switch to Chinese"><span lang="zh-CN">中文</span></a><span lang="en" aria-current="true">EN</span></div><a class="rss" href="/en/rss.xml" aria-label="Subscribe via RSS" title="Subscribe via RSS"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="4" cy="16" r="1.2" fill="currentColor" stroke="none"></circle><path d="M3 9a8 8 0 0 1 8 8M3 3a14 14 0 0 1 14 14"></path></svg></a></nav></header><main><div class="section-head" data-astro-cid-d7ujiis4><h1 data-astro-cid-d7ujiis4>Projects</h1></div><a class="entry" href="/en/projects/cp-contests-calendar/" data-astro-cid-d7ujiis4><svg class="cover" viewBox="0 0 240 144" aria-hidden="true" data-astro-cid-d7ujiis4><rect width="240" height="144" rx="5" fill="var(--pine)" data-astro-cid-d7ujiis4></rect><g transform="rotate(-6 120 72)" data-astro-cid-d7ujiis4><rect x="52" y="24" width="136" height="101" rx="6" fill="var(--paper)" data-astro-cid-d7ujiis4></rect><path d="M52 46h136M64 71h112M64 91h112M80 53v60m16 0V53m16 0v60m16 0V53m16 0v60m16 0V53" stroke="var(--rule)" data-astro-cid-d7ujiis4></path><path d="M78 18v14m84 0V18" stroke="#ddac77" stroke-width="6" stroke-linecap="round" data-astro-cid-d7ujiis4></path><path d="M84 62h24m-40 19h56m24 0h24" stroke="#638a78" stroke-width="8" stroke-linecap="round" data-astro-cid-d7ujiis4></path><circle cx="136" cy="101" r="7" fill="var(--rust)" data-astro-cid-d7ujiis4></circle></g></svg><div data-astro-cid-d7ujiis4><h2 data-astro-cid-d7ujiis4>CP Contests Calendar</h2><p data-astro-cid-d7ujiis4>Browse Olympiads and XCPC schedules and filter your calendar by category.</p></div><span class="arrow" aria-hidden="true" data-astro-cid-d7ujiis4>→</span></a></main><footer><span>© 2026 Milmon</span><a href="https://astro.build/">Built with Astro</a></footer></body></html>
